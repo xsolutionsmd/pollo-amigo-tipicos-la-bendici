@@ -60,3 +60,7 @@ Retain the dedicated `polloamigo-build-20261018` builder/current cache, current 
 ## December 22, 2026 font delivery
 
 Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licenses remain in `app/public/fonts`. Latin, accented text, punctuation and all characters used on the pages were retained. Source Code Pro, where used, retains its full character set. Every built page matched the prior first viewport at 390 and 1440 CSS pixels in Chromium once fonts and images settled.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://polloamigo-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.
