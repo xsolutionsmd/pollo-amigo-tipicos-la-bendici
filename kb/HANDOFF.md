@@ -56,3 +56,7 @@ Unknowns remain omitted: current in-store prices, individual operator name, holi
 ## Cleanup
 
 Retain the dedicated `polloamigo-build-20261018` builder/current cache, current correction check image, `app/node_modules` and `app/dist` for the immediate Derek-photo work; recheck after that variation. Preserve evidence, package, source and active managed runtime/recovery state. Own browser tabs close at handoff. The obsolete first-release archive remains intact because automatic approval review rejected its recycling; the private handoff records its exact path and 23,185,408-byte size for manual cleanup. Do not retry through another tool or shell. No global prune, gateway modification or unrelated cleanup.
+
+## December 22, 2026 font delivery
+
+Vite now fingerprints WOFF2 files in `app/src/fonts` and the preload URLs. Licenses remain in `app/public/fonts`. Latin, accented text, punctuation and all characters used on the pages were retained. Source Code Pro, where used, retains its full character set. Every built page matched the prior first viewport at 390 and 1440 CSS pixels in Chromium once fonts and images settled.
